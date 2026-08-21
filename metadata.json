@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản lý Phòng Thực Hành - ĐH Hải Phòng",
+  "description": "Hệ thống đăng ký, quản lý và tra cứu lịch phòng thực hành, phòng thí nghiệm, kiểm tra trùng lịch và phê duyệt dành cho Trường Đại học Hải Phòng (DHHP)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

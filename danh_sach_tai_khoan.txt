@@ -1,0 +1,123 @@
+========================================================================================
+   DANH SÁCH TÀI KHOẢN ĐĂNG NHẬP HỆ THỐNG QUẢN LÝ PHÒNG THỰC HÀNH - THÍ NGHIỆM
+                     TRƯỜNG ĐẠI HỌC HẢI PHÒNG (HAIPHONG UNIVERSITY)
+========================================================================================
+
+* Lưu ý khi đăng nhập:
+  - Hệ thống hỗ trợ đăng nhập nhanh bằng: Mã định danh (Mã Cán bộ / Mã Giảng viên) HOẶC Email của trường.
+  - Mật khẩu mặc định demo cho tất cả tài khoản: 123456 (hoặc bất kỳ mật khẩu nào từ 6 ký tự).
+  - Có thể chọn nhanh bằng các nút bấm "Tài khoản mẫu" ngay trên giao diện Đăng nhập.
+
+----------------------------------------------------------------------------------------
+I. TÀI KHOẢN QUẢN TRỊ VIÊN HỆ THỐNG / QUẢN TRỊ CSVC (ADMIN)
+----------------------------------------------------------------------------------------
+1. ThS. Hoàng Quốc Bảo
+   - Vai trò: Quản trị viên (Toàn quyền duyệt phòng, quản lý người dùng, thiết bị, báo cáo)
+   - Mã Cán bộ: AD-DHHP01
+   - Email: bao.hq@dhhp.edu.vn
+   - Đơn vị: Phòng Quản trị Cơ sở vật chất và Đầu tư
+   - Số điện thoại: 0912.345.678
+   - Mật khẩu: 123456
+
+----------------------------------------------------------------------------------------
+II. DANH SÁCH TÀI KHOẢN GIẢNG VIÊN (LECTURER) THEO CÁC KHOA
+----------------------------------------------------------------------------------------
+1. TS. Nguyễn Văn Nam
+   - Mã GV: GV-CNTT08
+   - Email: nam.nv@dhhp.edu.vn
+   - Khoa: Khoa Công nghệ thông tin
+   - Chuyên môn: Khoa học máy tính & Mạng máy tính
+   - SĐT: 0988.112.233
+   - Mật khẩu: 123456
+
+2. PGS.TS. Đỗ Thị Thu Trang
+   - Mã GV: GV-KHTN02
+   - Email: trang.dtt@dhhp.edu.vn
+   - Khoa: Khoa Toán và Khoa học tự nhiên
+   - Chuyên môn: Vật lý Ứng dụng & Quang học
+   - SĐT: 0977.334.455
+   - Mật khẩu: 123456
+
+3. TS. Nguyễn Thị Bích Ngọc
+   - Mã GV: GV-THMN05
+   - Email: ngoc.ntb@dhhp.edu.vn
+   - Khoa: Khoa Tiểu học và mầm non
+   - Chuyên môn: Nghiệp vụ Sư phạm & Microteaching
+   - SĐT: 0904.556.778
+   - Mật khẩu: 123456
+
+4. TS. Trần Quang Hưng
+   - Mã GV: GV-CNTT02
+   - Email: hung.tq@dhhp.edu.vn
+   - Khoa: Khoa Công nghệ thông tin
+   - Chuyên môn: Trí tuệ nhân tạo & Thị giác máy tính
+   - SĐT: 0912.888.999
+   - Mật khẩu: 123456
+
+5. ThS. Vũ Thị Mai Lan
+   - Mã GV: GV-KHTN07
+   - Email: lan.vtm@dhhp.edu.vn
+   - Khoa: Khoa Toán và Khoa học tự nhiên
+   - Chuyên môn: Hóa học hữu cơ & Phân tích
+   - SĐT: 0936.445.566
+   - Mật khẩu: 123456
+
+6. TS. Lê Hoàng Yến
+   - Mã GV: GV-KHXH01
+   - Email: yen.lh@dhhp.edu.vn
+   - Khoa: Khoa Khoa học xã hội
+   - Chuyên môn: Ngôn ngữ học ứng dụng & Dịch thuật
+   - SĐT: 0915.223.344
+   - Mật khẩu: 123456
+
+7. TS. Lê Văn Đạt
+   - Mã GV: GV-CNKT03
+   - Email: dat.lv@dhhp.edu.vn
+   - Khoa: Khoa Công nghệ và kỹ thuật
+   - Chuyên môn: Điện tử viễn thông & Tự động hóa
+   - SĐT: 0968.778.899
+   - Mật khẩu: 123456
+
+8. ThS. Bùi Đình Tuấn
+   - Mã GV: GV-XD02
+   - Email: tuan.bd@dhhp.edu.vn
+   - Khoa: Khoa Xây dựng
+   - Chuyên môn: Kỹ thuật công trình & Kết cấu xây dựng
+   - SĐT: 0982.334.455
+   - Mật khẩu: 123456
+
+9. ThS. Vũ Đức Thịnh
+   - Mã GV: GV-CTGD01
+   - Email: thinh.vd@dhhp.edu.vn
+   - Khoa: Khoa Chính trị tâm lý và giáo dục thể chất
+   - Chuyên môn: Lý luận chính trị & Giáo dục thể chất
+   - SĐT: 0945.667.889
+   - Mật khẩu: 123456
+
+10. TS. Phạm Thị Hương Lan
+    - Mã GV: GV-TLGD03
+    - Email: lan.pth@dhhp.edu.vn
+    - Khoa: Khoa Tâm lý giáo dục học
+    - Chuyên môn: Tâm lý học học đường & Phát triển tư duy
+    - SĐT: 0973.112.334
+    - Mật khẩu: 123456
+
+11. PGS.TS. Đỗ Minh Quân
+    - Mã GV: GV-KTTC02
+    - Email: quan.dm@dhhp.edu.vn
+    - Khoa: Khoa Kế toán tài chính
+    - Chuyên môn: Kế toán quản trị & Tài chính doanh nghiệp
+    - SĐT: 0903.445.667
+    - Mật khẩu: 123456
+
+12. TS. Hoàng Minh Trí
+    - Mã GV: GV-KTQT01
+    - Email: tri.hm@dhhp.edu.vn
+    - Khoa: Khoa Kinh tế và Quản trị kinh doanh
+    - Chuyên môn: Quản trị chuỗi cung ứng & Kinh tế số
+    - SĐT: 0918.990.112
+    - Mật khẩu: 123456
+
+========================================================================================
+Bản quyền thuộc Nguyễn Vũ Xuân Kiên . Contact 0334613184 . Khoa Công nghệ thông tin Đại học Hải Phòng
+========================================================================================
